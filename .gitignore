@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large files — see data/README.md for download instructions)
+data/*.csv
+data/*.parquet
+data/*.json
+
+# Models (large binary files — retrain via notebooks/Diamonds.ipynb)
+models/*.pkl
+models/*.pth
+models/*.joblib
+
+# Environment variables
+.env
+.env.local
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
